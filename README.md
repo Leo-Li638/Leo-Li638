@@ -1,30 +1,30 @@
-# 你好，我是李玉涛（Leo）👋
+# Hi, I'm Li Yutao (Leo) 👋
 
-**长春师范大学 · 数据科学与大数据技术（理学学士）+ 数学双学位 · 2027 届**
+**Changchun Normal University · B.S. in Data Science and Big Data Technology + Double Degree in Mathematics · Class of 2027**
 
-→ **个人技术主页：[一.chat](https://xn--4gq.chat)**（Punycode: `xn--4gq.chat`）
+→ **Personal tech homepage: [一.chat](https://xn--4gq.chat)** (Punycode: `xn--4gq.chat`)
 
-数据科学与数学双学位在读，方向 Java 后端 / AI 应用（RAG · Agent）/ 数据分析。所有项目从需求分析、数据库设计到开发部署独立完成，仓库与主页长期更新。
+Double-degree undergraduate in Data Science and Mathematics, focused on Java backend / AI applications (RAG · Agent) / data analysis. Every project is built independently end-to-end — from requirements analysis and database design to development and deployment. Repos and homepage are actively maintained.
 
-## 🔧 项目矩阵
+## 🔧 Project Matrix
 
-| 项目 | 一句话 | 仓库 |
+| Project | One-liner | Repo |
 |---|---|---|
-| **SmartClass 智学在线** | K12 学情分析平台：拉普拉斯平滑 + 艾宾浩斯遗忘曲线的可解释推题引擎，16 表，三角色 20+ 页面 | [smartclass](https://github.com/Leo-Li638/smartclass) |
-| **OrderBoss 接单宝** | 外卖聚合接单系统，多平台订单聚合处理 | [orderboss](https://github.com/Leo-Li638/orderboss) |
-| **绿源环保设备商城** | Spring Boot 电商系统 | [huanbao-mall](https://github.com/Leo-Li638/huanbao-mall) |
-| **游戏数值作品集** | 卡牌/ROI 拆解与数值框架 | [game-numerical-portfolio](https://github.com/Leo-Li638/game-numerical-portfolio) |
-| **燎原火 AI 平台** | Docker + Dify + Ollama + DeepSeek 双层记忆架构（15 容器） | 部署型项目，见主页介绍 |
+| **SmartClass** | K12 learning-analytics platform: explainable question-recommendation engine with Laplace smoothing + Ebbinghaus forgetting curve; 16 tables, 3 roles, 20+ pages | [smartclass](https://github.com/Leo-Li638/smartclass) |
+| **OrderBoss** | Food-delivery order aggregation system for multi-platform order processing | [orderboss](https://github.com/Leo-Li638/orderboss) |
+| **GreenSource Eco-Equipment Mall** | Spring Boot e-commerce system | [huanbao-mall](https://github.com/Leo-Li638/huanbao-mall) |
+| **Game Numerical Design Portfolio** | Card game / ROI breakdown and numerical balancing frameworks | [game-numerical-portfolio](https://github.com/Leo-Li638/game-numerical-portfolio) |
+| **Prairie Fire AI Platform** | Docker + Dify + Ollama + DeepSeek two-tier memory architecture (15 containers) | Deployment project — see homepage intro |
 
-## 🏆 奖项与证书
+## 🏆 Awards & Certificates
 
-- 全国大学生数学竞赛 **国家三等奖**
-- 美国大学生数学建模竞赛（MCM/ICM）**S 奖**
-- 全国大学生数学建模竞赛 省级二等奖
-- 中国大学生计算机设计大赛 省级三等奖
-- **CET-6：538 分** ｜ **高中数学教师资格证** ｜ 普通话二级乙等
+- National College Mathematics Competition — **National Third Prize**
+- MCM/ICM (Mathematical Contest in Modeling) — **S Award**
+- CUMCM (China Undergraduate Mathematical Contest in Modeling) — Provincial Second Prize
+- China Collegiate Computing Contest — Provincial Third Prize
+- **CET-6: 538** | **High School Mathematics Teacher Certification** | Putonghua Proficiency Test Level 2-B
 
-## 📫 找到我
+## 📫 Find Me
 
-- 个人主页（全部项目与实践记录）：**[一.chat](https://xn--4gq.chat)**
-- 本账号（Leo-Li638）为唯一 GitHub 账号，旧号 Felix-638 已弃用
+- Personal homepage (all projects & practice records): **[一.chat](https://xn--4gq.chat)**
+- This account (Leo-Li638) is my only GitHub account; the old account Felix-638 is deprecated.
